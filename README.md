@@ -1,6 +1,6 @@
 # API ChecarObesidade
 
-**API REST** em Python (Flask) que recebe dados de hábitos e condição física de uma pessoa, classifica o **nível de obesidade** com um modelo de Machine Learning e persiste o resultado em banco SQLite. Faz parte do material da disciplina **Desenvolvimento Full Stack Básico**.
+**API REST** em Python (Flask) que recebe dados de hábitos e condição física de uma pessoa, classifica o **nível de obesidade** com um modelo de Machine Learning e persiste o resultado em banco SQLite. Faz parte do material da disciplina **Engenharia de Software para Sistemas Inteligentes**.
 
 O front-end (pasta [../front_end](../front_end)) consome esta API.
 
