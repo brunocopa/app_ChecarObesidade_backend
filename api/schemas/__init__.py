@@ -1,0 +1,2 @@
+from schemas.condicao_fisica import CondicaoFisicaSchema, ListagemCondicaoFisicaSchema, CondicaoFisicaViewSchema, CondicaoFisicaUpdateSchema, CondicaoFisicaDelSchema, apresenta_condicaoFisica, apresenta_condicao_fisica
+from schemas.error import ErrorSchema

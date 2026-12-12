@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>APP ChecarObesidade</title>
+</head>
+
+<body>
+     <!-- Cabeçalho de informações do sistema -->
+    <header>
+        <div class="banner">
+            <img src="img/img02.png" height="200px"
+                alt="banner"> 
+        </div>
+    </header>
+
+  <!-- Opções para adicionar uma nova condição física -->
+    <section class="novaCondicaoFisica">
+        <!-- Coluna 1: dados pessoais -->
+        <fieldset class="colunaForm">
+            <legend>Dados pessoais</legend>
+            <label for="novoGender">Gênero</label>
+            <select id="novoGender">
+                <option value="" disabled selected>Select</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select>
+            <label for="novoAge">Idade</label>
+            <input type="number" id="novoAge" min="0" step="1" placeholder="Anos">
+            <label for="novoHeight">Altura (m)</label>
+            <input type="number" id="novoHeight" min="0" step="0.01" placeholder="Ex.: 1.75">
+            <label for="novoWeight">Peso (kg)</label>
+            <input type="number" id="novoWeight" min="0" step="0.1" placeholder="Ex.: 70">
+            <label for="novoFamilyObesity">Histórico familiar de obesidade</label>
+            <select id="novoFamilyObesity">
+                <option value="" disabled selected>Select</option>
+                <option value="yes">yes</option>
+                <option value="no">no</option>
+            </select>
+        </fieldset>
+
+        <!-- Coluna 2: hábitos alimentares -->
+        <fieldset class="colunaForm">
+            <legend>Hábitos alimentares</legend>
+            <label for="novoFavc">Alimentos muito calóricos (FAVC)</label>
+            <select id="novoFavc">
+                <option value="" disabled selected>Select</option>
+                <option value="yes">yes</option>
+                <option value="no">no</option>
+            </select>
+            <label for="novoFcvc">Vegetais nas refeições (FCVC)</label>
+            <input type="number" id="novoFcvc" min="0" step="1" placeholder="Frequência">
+            <label for="novoNcp">Refeições principais por dia (NCP)</label>
+            <input type="number" id="novoNcp" min="0" step="0.1" placeholder="Quantidade">
+            <label for="novoCaec">Come entre as refeições (CAEC)</label>
+            <select id="novoCaec">
+                <option value="" disabled selected>Select</option>
+                <option value="no">no</option>
+                <option value="Sometimes">Sometimes</option>
+                <option value="Frequently">Frequently</option>
+                <option value="Always">Always</option>
+            </select>
+            <label for="novoCh2o">Consumo de água (CH2O)</label>
+            <input type="number" id="novoCh2o" min="0" step="0.1" placeholder="Litros/dia">
+            <label for="novoScc">Monitora calorias (SCC)</label>
+            <select id="novoScc">
+                <option value="" disabled selected>Select</option>
+                <option value="yes">yes</option>
+                <option value="no">no</option>
+            </select>
+        </fieldset>
+
+        <!-- Coluna 3: estilo de vida -->
+        <fieldset class="colunaForm">
+            <legend>Estilo de vida</legend>
+            <label for="novoCalc">Consumo de álcool (CALC)</label>
+            <select id="novoCalc">
+                <option value="" disabled selected>Select</option>
+                <option value="no">no</option>
+                <option value="Sometimes">Sometimes</option>
+                <option value="Frequently">Frequently</option>
+                <option value="Always">Always</option>
+            </select>
+            <label for="novoSmoke">Fumante</label>
+            <select id="novoSmoke">
+                <option value="" disabled selected>Select</option>
+                <option value="yes">yes</option>
+                <option value="no">no</option>
+            </select>
+            <label for="novoFaf">Atividade física (FAF)</label>
+            <input type="number" id="novoFaf" min="0" step="0.1" placeholder="Frequência">
+            <label for="novoTue">Uso de eletrônicos (TUE)</label>
+            <input type="number" id="novoTue" min="0" step="1" placeholder="Tempo">
+            <label for="novoMtrans">Meio de transporte (MTRANS)</label>
+            <select id="novoMtrans">
+                <option value="" disabled selected>Select</option>
+                <option value="Public_Transportation">Public_Transportation</option>
+                <option value="Walking">Walking</option>
+                <option value="Automobile">Automobile</option>
+                <option value="Motorbike">Motorbike</option>
+                <option value="Bike">Bike</option>
+            </select>
+        </fieldset>
+
+        <button onclick="novaCondicaoFisica()" class="addBtn">Adicionar</button>
+    </section>
+
+ 
+      <!-- Tabela com condições físicas existentes -->
+    <section class="condicaoFisica">
+        <table id="tablecondicaoFisica">
+            <tr>
+                <th>ID</th>
+                <th>Gênero</th>
+                <th>Idade</th>
+                <th>Altura</th>
+                <th>Peso</th>
+                <th>Hist. familiar</th>
+                <th>FAVC</th>
+                <th>FCVC</th>
+                <th>NCP</th>
+                <th>CAEC</th>
+                <th>Fumante</th>
+                <th>CH2O</th>
+                <th>SCC</th>
+                <th>FAF</th>
+                <th>TUE</th>
+                <th>CALC</th>
+                <th>Transporte</th>
+                <th>Nível de obesidade</th>
+                <th><img src="https://cdn-icons-png.flaticon.com/512/126/126468.png" width="15px" height="15px"></th>
+            </tr>
+        </table>
+    </section>
+
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
+
+
