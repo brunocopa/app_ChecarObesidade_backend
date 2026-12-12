@@ -26,13 +26,11 @@ api/
 
 ## Como subir a API localmente
 
-Requisito: **Python 3.11** (o `scikit-learn==1.6.1` do modelo não possui build para o Python 3.14).
-
 Execute a partir da pasta `api`:
 
 ```powershell
 # 1. Criar o ambiente virtual
-py -3.11 -m venv venv
+python -m venv venv   
 
 # 2. Ativar (se bloqueado: Set-ExecutionPolicy -Scope Process Bypass)
 .\venv\Scripts\Activate.ps1
